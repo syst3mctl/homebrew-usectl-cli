@@ -2,18 +2,18 @@ cask "usectl" do
   name "usectl"
   desc "CLI for the usectl deployment platform"
   homepage "https://usectl.com"
-  version "2.16.0"
+  version "2.16.1"
 
   binary "usectl"
 
   on_macos do
     on_intel do
       url "https://github.com/syst3mctl/usectl-cli/releases/download/v#{version}/usectl_#{version}_darwin_amd64.tar.gz"
-      sha256 "cf29856f4bc8c32980a795cd5b028a2bac21c46a0f4605932cafce19ab28283f"
+      sha256 "22c7c97168d642945c372ca9cc0b726b59b29c484d0bef2b63f96dfb51b10420"
     end
     on_arm do
       url "https://github.com/syst3mctl/usectl-cli/releases/download/v#{version}/usectl_#{version}_darwin_arm64.tar.gz"
-      sha256 "8f107d8393ef7a2bc99e2b8b891cd96004eec74434962a7514234d488016ce77"
+      sha256 "6bc11b5c4350537ee8a88b1d2912694ab47b4f51da320b7e41098cd52c93d6b7"
     end
   end
 
